@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(git status)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(bash engine/scripts/seedance.sh --dry-run:*)",
+      "Bash(bash engine/scripts/seedream.sh --dry-run:*)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(./.env)"
+    ]
+  }
+}

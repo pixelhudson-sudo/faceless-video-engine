@@ -1,0 +1,15 @@
+# Secrets — never commit
+.env
+
+# Generated media (big files, regenerable)
+engine/output/
+engine/post-packs/
+
+# Mentor's private research (not part of the course)
+documents/
+
+# macOS noise
+.DS_Store
+
+# Obsidian workspace noise (if opened in Obsidian)
+.obsidian/
